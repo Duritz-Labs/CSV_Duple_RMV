@@ -1,0 +1,5 @@
+{
+  "name": "CSV Duplicate Remover",
+  "description": "Upload CSV files to identify and remove duplicate entries based on specific columns.",
+  "requestFramePermissions": []
+}
